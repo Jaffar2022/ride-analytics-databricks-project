@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Real-Time Ride Analytics Platform on Databricks
 
 End-to-end streaming analytics platform simulating how ride-booking companies monitor millions of rides in real time — built with Spark Structured Streaming, Lakeflow Declarative Pipelines, and Databricks AI/BI.
@@ -127,3 +128,6 @@ Works for **any** dashboard in your workspace — even ones not yet tracked in a
 - **Ride status mix:** 72% completed · 13% user-cancelled · 8% driver-cancelled · 7% no driver
 - **Payment mix:** UPI 52% · Cash 22% · Card 15% · Wallet 11%
 - **Peak hours:** 8–10am and 6–9pm with 1.3–2.0× surge multiplier
+=======
+# ride-analytics-databricks-project
+>>>>>>> 1caeccfdebb2d0c079cc0f643ccb8f18573e8018
